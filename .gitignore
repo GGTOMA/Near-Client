@@ -1,0 +1,11 @@
+node_modules/
+dist/
+out/
+.tmp/
+research/
+shots/.ssr/
+shot-debug.log
+*.log
+NLauncher.lnk
+NLauncher.cmd
+*.part
