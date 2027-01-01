@@ -255,7 +255,7 @@ h1,h2,h3{font-family:var(--font-display);font-weight:700;letter-spacing:-.02em;l
 .shots__main{margin-bottom:14px}
 .shot{position:relative;display:block;width:100%;padding:0;cursor:zoom-in;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--panel);transition:border-color .3s,transform .35s var(--ease),box-shadow .35s;text-align:left}
 .shot:hover{border-color:rgba(255,178,122,.4);box-shadow:0 26px 60px -30px rgba(0,0,0,.9),0 20px 50px -34px rgba(255,122,69,.5);transform:translateY(-3px)}
-.shot img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top center;transition:transform .8s var(--ease)}
+.shot img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top center;transition:transform .8s var(--ease)}
 .shots__main .shot img{aspect-ratio:16/8.3}
 .shot:hover img{transform:scale(1.025)}
 .shot__cap{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:34px 18px 13px;background:linear-gradient(180deg,transparent,rgba(5,4,10,.9));font-size:.84rem;font-weight:600;color:#fdf6ee;pointer-events:none}
