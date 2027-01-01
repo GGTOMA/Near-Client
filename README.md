@@ -30,9 +30,9 @@
 
 ## Установка и запуск
 
-Готовый установщик для Windows x64 — **`NearClient-Setup-1.0.0.exe`** — лежит в разделе [Releases](https://github.com/GGTOMA/Near-Client/releases) и на сайте проекта: https://ggtoma.github.io/Near-Client/. Установщик ставит Near Client в `%LOCALAPPDATA%\Programs\Near Client`, создаёт ярлыки на рабочем столе и в меню «Пуск» и добавляет деинсталлятор в список установленных приложений. Данные лаунчера хранятся в `%APPDATA%\NearClient` и при переустановке не удаляются.
+Готовый установщик для Windows x64 — **`NearClient-Setup-1.0.0.exe`** — лежит в разделе [Releases](https://github.com/GGTOMA/Near-Client/releases) и на сайте проекта: https://ggtoma.github.io/Near-Client/. Установщик ставит Near Client в `%LOCALAPPDATA%\Programs\Near Client`, создаёт ярлыки на рабочем столе и в меню «Пуск» и добавляет деинсталлятор в список установленных приложений. Данные лаунчера хранятся в `%APPDATA%\NearClient` и при переустановке не удаляются. Установщик собран в Inno Setup 6.0.5; установка, ярлыки и удаление проверены на Windows 11 x64.
 
-Портативная сборка: папка `Near Client` на рабочем столе (или `out\NearClient-win32-x64\` после `npm run pack`).
+Портативная сборка для разработки: `out\NearClient-win32-x64\` после `npm run pack` (запуск — `npm run launch`). Прежняя папка `Near Client` на рабочем столе от 27.12.2026 удалена, чтобы не запускалась устаревшая копия; штатный способ установки — установщик.
 
 | Что | Где |
 |---|---|
@@ -44,9 +44,9 @@
 | Старый профиль | `%APPDATA%\NLauncher` не используется и не изменяется |
 
 ```powershell
-npm run installer  # собрать установщик out/NearClient-Setup-1.0.0.exe (нужен NSIS 3)
-npm run launch     # запустить развёрнутый NearClient.exe с рабочего стола
-npm run deploy     # пересобрать renderer/main, упаковать и обновить копию на рабочем столе
+npm run installer  # собрать установщик out/NearClient-Setup-1.0.0.exe (нужен Inno Setup 6, ISCC.exe)
+npm run launch     # запустить упакованную сборку (или копию на рабочем столе, если она есть)
+npm run deploy     # пересобрать renderer/main, упаковать и обновить портативную копию на рабочем столе
 ```
 
 Другие команды:
@@ -60,6 +60,12 @@ npm run pack        # упаковать в out/NearClient-win32-x64/NearClient.
 npm run shot -- ... # скриншоты (см. «Демо-режим и скриншоты»)
 npm test            # тесты (787 проверок)
 ```
+
+## Сайт
+
+Лендинг проекта — статический сайт в `site/` (HTML, CSS, JS и скриншоты, без сборщика): возможности, все 20 сборок, галерея, требования и кнопка загрузки установщика из Releases. Опубликован на GitHub Pages: https://ggtoma.github.io/Near-Client/.
+
+Локальный просмотр: `npx serve site` или `python -m http.server -d site 8080`. Публикация: содержимое `site/` в ветку `gh-pages` (в корне), в настройках репозитория Pages — источник `gh-pages` / `/`. Кнопка «Скачать» ведёт на `https://github.com/GGTOMA/Near-Client/releases/latest/download/NearClient-Setup-1.0.0.exe`. Свой домен подключается в Pages → Custom domain (файл `CNAME` в `site/`) после покупки или делегирования домена.
 
 ## Готовые сборки
 
@@ -262,7 +268,7 @@ npm test
 
 Запуск подтверждался по окну игры в `tasklist` и записям `Created window using SDL`, `Using graphics backend` в `latest.log` сборки.
 
-Упакованная сборка `out/NearClient-win32-x64/NearClient.exe` проверена в режиме съёмки: запускается, рендерит актуальный интерфейс Near Client, поддерживает `--shot=…` и `--route=…`. Развёрнутая копия в папке `Near Client` на рабочем столе — тот же файл; `npm run deploy` обновляет её и ярлыки «Near Client», `npm run launch` запускает именно развёрнутую копию. Версия EXE: `ProductName = Near Client`, `FileDescription = Near Client — лаунчер Minecraft`, `OriginalFilename = NearClient.exe`.
+Упакованная сборка `out/NearClient-win32-x64/NearClient.exe` проверена в режиме съёмки: запускается, рендерит актуальный интерфейс Near Client, поддерживает `--shot=…` и `--route=…`. Тот же файл входит в установщик и ставится в `%LOCALAPPDATA%\Programs\Near Client`; `npm run launch` запускает установленную/упакованную сборку, `npm run deploy` по-прежнему умеет развернуть портативную копию на рабочем столе для разработки. Версия EXE: `ProductName = Near Client`, `FileDescription = Near Client — лаунчер Minecraft`, `OriginalFilename = NearClient.exe`.
 
 Если запускать EXE из окружения, где унаследована переменная `ELECTRON_RUN_AS_NODE=1` (например, из Electron-приложения), её нужно снять в текущей сессии: `Remove-Item Env:ELECTRON_RUN_AS_NODE` — иначе Electron пытается работать как Node и отклоняет `--shot`/`--route`.
 
@@ -302,12 +308,15 @@ src/shared/presets.js     сгенерированный каталог 20 сб�
 scripts/
   build-presets.mjs       генерация и валидация каталога сборок
   build-main.mjs, dev.mjs, pack.mjs, deploy.mjs, launch.mjs, shot.mjs
+  installer.mjs           сборка установщика Inno Setup (npm run installer)
   make-icon.py            генератор иконок из build/icon.svg
   test-core.mjs, test-catalog.mjs
   tests/                  catalog-presets, mod-mock, mods-normalize, mods-network, mods-install
-build/                    icon.svg, icon.png, icon.ico — знак Near Client
+build/                    icon.svg, icon.png, icon.ico — знак Near Client; installer.iss — сценарий установщика
+site/                     лендинг для GitHub Pages: index.html, style.css, site.js, assets/
 shots/                    14 финальных скриншотов
 docs/UI-SPEC.md           дизайн-система и UI-состояния
+LICENSE                   MIT
 ```
 
 ## Лицензия

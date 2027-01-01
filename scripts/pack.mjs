@@ -16,7 +16,7 @@ if (!fs.existsSync(icon)) {
 // Everything the app needs at runtime is already bundled into dist/ by
 // esbuild + Vite, so node_modules and all development folders are excluded.
 const ignore = [
-  /^\/(node_modules|research|shots|docs|scripts|out|\.tmp|\.git|build)(\/|$)/,
+  /^\/(node_modules|research|shots|docs|scripts|out|\.tmp|\.git|build|site)(\/|$)/,
   /^\/(README\.md|shot-debug\.log|vite\.config\.mjs|\.gitignore|package-lock\.json|(?:Near Client|NearClient)\.lnk|(?:NearClient|NLauncher)\.cmd)$/
 ];
 

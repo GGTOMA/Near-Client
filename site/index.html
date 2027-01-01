@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Near Client — лаунчер Minecraft с 20 готовыми сборками</title>
+  <meta name="description" content="Near Client — бесплатный лаунчер Minecraft для Windows: 20 готовых сборок, 354 мода, Create, Aeronautics и Mekanism, офлайн-аккаунты. Скачайте установщик.">
+  <meta name="theme-color" content="#09080f">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://ggtoma.github.io/Near-Client/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Near Client">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Near Client — лаунчер Minecraft с 20 готовыми сборками">
+  <meta property="og:description" content="20 сборок, 354 мода, Create, Aeronautics и Mekanism, офлайн-аккаунты и автоматическая установка Java. Скачайте установщик для Windows.">
+  <meta property="og:url" content="https://ggtoma.github.io/Near-Client/">
+  <meta property="og:image" content="https://ggtoma.github.io/Near-Client/assets/home.png">
+  <meta property="og:image:width" content="1702">
+  <meta property="og:image:height" content="1020">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Near Client — лаунчер Minecraft с 20 готовыми сборками">
+  <meta name="twitter:description" content="20 сборок, 354 мода, Create, Aeronautics и Mekanism, офлайн-аккаунты. Установщик для Windows.">
+  <meta name="twitter:image" content="https://ggtoma.github.io/Near-Client/assets/home.png">
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Near Client","operatingSystem":"Windows 10, Windows 11","applicationCategory":"GameApplication","softwareVersion":"1.0.0","fileSize":"114 MB","downloadUrl":"https://github.com/GGTOMA/Near-Client/releases/latest/download/NearClient-Setup-1.0.0.exe","url":"https://ggtoma.github.io/Near-Client/","license":"https://opensource.org/licenses/MIT","offers":{"@type":"Offer","price":"0","priceCurrency":"RUB"},"description":"Независимый лаунчер Minecraft для Windows с 20 готовыми сборками, 354 модами, офлайн-аккаунтами и автоматической установкой Java."}
+  </script>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="brand" href="#top" aria-label="Near Client — наверх">
+      <img src="assets/icon.png" width="36" height="36" alt="">
+      <span>Near <em>Client</em></span>
+    </a>
+    <nav class="nav__links" aria-label="Основная навигация">
+      <a href="#features">Возможности</a>
+      <a href="#tech">Технологии</a>
+      <a href="#packs">Сборки</a>
+      <a href="#screens">Скриншоты</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <div class="nav__actions">
+      <a class="nav__gh" href="https://github.com/GGTOMA/Near-Client" target="_blank" rel="noopener" aria-label="Near Client на GitHub" title="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.29 9.42 7.86 10.95.58.1.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.7 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.18c0 .31.21.66.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></a>
+      <a class="btn btn--primary btn--sm" href="#download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg> Скачать</a>
+      <button class="nav__burger" id="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero__grid">
+        <div class="hero__copy">
+          <div class="eyebrow eyebrow--dot">Near Client 1.0.0 · Windows 10/11 x64</div>
+          <h1>Minecraft,<br><span class="accent">собранный</span> для тебя.</h1>
+          <p class="lead">20 готовых сборок, 354 мода и офлайн-аккаунты — в одном лёгком лаунчере. Create, Aeronautics, Mekanism и сотни других модов ставятся сами: выбираешь сборку и нажимаешь «Играть».</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--lg" href="https://github.com/GGTOMA/Near-Client/releases/latest/download/NearClient-Setup-1.0.0.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg> Скачать установщик <span class="btn__meta">.exe</span></a>
+            <a class="btn btn--ghost btn--lg" href="#packs">Выбрать сборку <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m0 0-6-6m6 6-6 6"/></svg></a>
+          </div>
+          <ul class="hero__meta">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Бесплатно и без регистрации</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Офлайн-запуск</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg> Открытый исходный код</li>
+          </ul>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__glow" aria-hidden="true"></div>
+          <div class="hero__shot">
+            <img src="assets/home.png" width="1702" height="1020" alt="Главный экран Near Client: подборка сборок и кнопка запуска" fetchpriority="high">
+          </div>
+          <div class="hero__float hero__float--a">
+            <span class="hero__float-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></svg></span>
+            <span><b>20 сборок</b><span>354 мода внутри</span></span>
+          </div>
+          <div class="hero__float hero__float--b">
+            <span class="hero__float-ico hero__float-ico--v"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1 1.55V21a2 2 0 1 1-4 0v-.09a1.7 1.7 0 0 0-1-1.55 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.7 1.7 0 0 0 .34-1.87 1.7 1.7 0 0 0-1.55-1H3a2 2 0 1 1 0-4h.09a1.7 1.7 0 0 0 1.55-1 1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.7 1.7 0 0 0 1.87.34h.01a1.7 1.7 0 0 0 1-1.55V3a2 2 0 1 1 4 0v.09a1.7 1.7 0 0 0 1 1.55 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.87v.01a1.7 1.7 0 0 0 1.55 1H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.55 1Z"/></svg></span>
+            <span><b>Create · Aeronautics</b><span>и Mekanism — из коробки</span></span>
+          </div>
+        </div>
+      </div>
+      <div class="stats reveal" aria-label="Near Client в цифрах">
+        <div class="stat"><b>20</b><span>готовых сборок под любой жанр</span></div>
+        <div class="stat"><b>354</b><span>записи модов в каталоге</span></div>
+        <div class="stat"><b>235</b><span>уникальных модов</span></div>
+        <div class="stat"><b>4</b><span>загрузчика: Fabric, NeoForge, Forge, Quilt</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec features" id="features">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Возможности</div>
+        <h2>Всё для игры — <span class="accent">уже внутри</span>.</h2>
+        <p>Near Client берёт на себя версии, моды, Java и запуск. Тебе остаётся выбрать настроение и нажать «Играть».</p>
+      </div>
+      <div class="features__grid">
+        <article class="feature reveal" data-delay="0">
+          <div class="feature__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></svg></div>
+          <h3>20 готовых сборок</h3>
+          <p>От «Турбо FPS» и «Технокузницы» до «Ночи страха» и «Тихого вечера». Каждая собрана под конкретную версию, загрузчик и настроение.</p>
+        </article>
+        <article class="feature reveal" data-delay="1">
+          <div class="feature__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5V8ZM3 8l9 5 9-5M12 13v8"/></svg></div>
+          <h3>Моды ставятся сами</h3>
+          <p><b>354 записи модов</b> (235 уникальных) из Modrinth и CurseForge. Зависимости, версии и совместимость лаунчер учитывает за тебя.</p>
+        </article>
+        <article class="feature reveal" data-delay="2">
+          <div class="feature__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1 1.55V21a2 2 0 1 1-4 0v-.09a1.7 1.7 0 0 0-1-1.55 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.7 1.7 0 0 0 .34-1.87 1.7 1.7 0 0 0-1.55-1H3a2 2 0 1 1 0-4h.09a1.7 1.7 0 0 0 1.55-1 1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.7 1.7 0 0 0 1.87.34h.01a1.7 1.7 0 0 0 1-1.55V3a2 2 0 1 1 4 0v.09a1.7 1.7 0 0 0 1 1.55 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.87v.01a1.7 1.7 0 0 0 1.55 1H21a2 2 0 1 1 0 4h-.09a1.7 1.7 0 0 0-1.55 1Z"/></svg></div>
+          <h3>Create, Aeronautics, Mekanism</h3>
+          <p>«Технокузница» и «Завод под ключ» на NeoForge 1.21.1: Create с аддонами, дирижабли Aeronautics и Mekanism. Конфликт <b>Sable ↔ ScalableLux</b> решается автоматически.</p>
+        </article>
+        <article class="feature reveal" data-delay="0">
+          <div class="feature__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div>
+          <h3>Офлайн-аккаунты</h3>
+          <p>Не нужен вход в Microsoft: ник, скин и локальный профиль. Играй в своём мире, даже когда интернет пропал.</p>
+        </article>
+        <article class="feature reveal" data-delay="1">
+          <div class="feature__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 21h14a3 3 0 0 0 .6-5.94A6 6 0 0 0 6 13.5 3.75 3.75 0 0 0 5 21Z"/></svg></div>
+          <h3>Версии и загрузчики</h3>
+          <p>Minecraft <b>26.4.1, 1.21.11, 1.21.1 и 1.20.1</b>; Fabric, NeoForge, Forge и Quilt. Нужная Java скачивается автоматически.</p>
+        </article>
+        <article class="feature reveal" data-delay="2">
+          <div class="feature__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 17 6-6-6-6m8 14h8"/></svg></div>
+          <h3>Понятный запуск</h3>
+          <p>Живая консоль, понятные ошибки и честный статус: если что-то пошло не так, ты увидишь причину, а не пустое окно.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="tech" id="tech">
+    <div class="wrap">
+      <div class="tech__grid">
+        <div class="tech__copy reveal">
+          <div class="eyebrow">Технологии</div>
+          <h2>Create, Aeronautics и Mekanism — <span class="accent">из коробки</span>.</h2>
+          <p>Две технологические сборки на NeoForge 1.21.1: <b>«Технокузница»</b> (19 модов) и <b>«Завод под ключ»</b> (15 модов). Create с аддонами, дирижабли Aeronautics, Mekanism, Sable и Refined Storage — от первой шестерёнки до летающего завода.</p>
+          <p>Зависимости уже включены в сборки, а конфликт Sable ↔ ScalableLux лаунчер снимает сам. Ничего не нужно доклеивать вручную.</p>
+          <div class="chips">
+            <span class="chip chip--accent">Create</span><span class="chip chip--accent">Create: Aeronautics</span><span class="chip chip--accent">Mekanism</span><span class="chip">Create: New Age</span><span class="chip">Create: Connected</span><span class="chip">Create: Diesel Generators</span><span class="chip">Create: Big Cannons</span><span class="chip">Create: Central Kitchen</span><span class="chip">Create: Jetpack</span><span class="chip">Create: Enchantment Industries</span><span class="chip">Create: Dragons Plus</span><span class="chip">Sable</span><span class="chip">Powah</span><span class="chip">Refined Storage</span><span class="chip chip--more">+ ещё 5</span>
+          </div>
+          <div class="tech__note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Зависимости и совместимость учтены — сборка устанавливается целиком и сразу готова к запуску.</span></div>
+        </div>
+        <div class="reveal" data-delay="1">
+          <div class="tech-card">
+            <div class="tech-card__top">
+              <span class="pill">NeoForge · 1.21.1</span>
+              <span class="tech-card__mods"><b>19</b><span>модов</span></span>
+            </div>
+            <h3>Техно<em>кузница</em></h3>
+            <p>Create, Aeronautics и Mekanism: от шестерёнки до дирижабля.</p>
+            <div class="chips">
+              <span class="chip chip--accent">Create</span><span class="chip chip--accent">Create: Aeronautics</span><span class="chip chip--accent">Mekanism</span><span class="chip">Create: New Age</span><span class="chip">Create: Connected</span><span class="chip">Create: Diesel Generators</span><span class="chip">Create: Big Cannons</span><span class="chip">Create: Central Kitchen</span><span class="chip">Create: Jetpack</span><span class="chip">Create: Enchantment Industries</span><span class="chip">Create: Dragons Plus</span><span class="chip chip--more">+ ещё 8</span>
+            </div>
+            <div class="tech-card__foot"><span class="dot"></span> Зависимости и конфликты учтены</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec packs" id="packs">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Сборки</div>
+        <h2>20 сборок — <span class="accent">на любой вечер</span>.</h2>
+        <p>Оптимизация, приключения, магия, хоррор, ферма или тихий уют. Все сборки собраны под конкретные версии Minecraft и загрузчики — выбирай и запускай.</p>
+      </div>
+      <div class="packs__grid">
+          <article class="pack reveal" data-delay="0" style="--pack:#2fb8a6">
+            <div class="pack__top"><span class="pack__cat">Оптимизация</span><span class="pack__ver">26.4.1</span></div>
+            <h3>Турбо FPS</h3>
+            <p>Максимальная плавность без потери картинки</p>
+            <div class="pack__foot"><span class="pack__loader">Fabric</span><span class="pack__mods">13 модов</span></div>
+          </article>
+          <article class="pack reveal" data-delay="1" style="--pack:#e3a65c">
+            <div class="pack__top"><span class="pack__cat">Креатив</span><span class="pack__ver">26.4.1</span></div>
+            <h3>Творческая мастерская</h3>
+            <p>Стройте быстрее: схематики, WorldEdit и полёт камеры</p>
+            <div class="pack__foot"><span class="pack__loader">Fabric</span><span class="pack__mods">16 модов</span></div>
+          </article>
+          <article class="pack reveal" data-delay="2" style="--pack:#4aa3d8">
+            <div class="pack__top"><span class="pack__cat">Приключение</span><span class="pack__ver">26.4.1</span></div>
+            <h3>Зов приключений</h3>
+            <p>Подземелья, руины и новые земли за каждым холмом</p>
+            <div class="pack__foot"><span class="pack__loader">Fabric</span><span class="pack__mods">20 модов</span></div>
+          </article>
+          <article class="pack reveal" data-delay="3" style="--pack:#5b9bd5">
+            <div class="pack__top"><span class="pack__cat">Сервер</span><span class="pack__ver">26.4.1</span></div>
+            <h3>Серверный набор</h3>
+            <p>Стабильный TPS и порядок на общем сервере</p>
+            <div class="pack__foot"><span class="pack__loader">Fabric</span><span class="pack__mods">11 модов</span></div>
+          </article>
+          <article class="pack reveal" data-delay="0" style="--pack:#3fae7a">
+            <div class="pack__top"><span class="pack__cat">SMP</span><span class="pack__ver">26.4.1</span></div>
+            <h3>SMP: тёплый круг</h3>
+            <p>Голос, метки и общие цели для дружного сервера</p>
+            <div class="pack__foot"><span class="pack__loader">Fabric</span><span class="pack__mods">14 модов</span></div>
+          </article>
+          <article class="pack reveal" data-delay="1" style="--pack:#b06a6a">
+            <div class="pack__top"><span class="pack__cat">Хоррор</span><span class="pack__ver">1.21.11</span></div>
+            <h3>Ночь страха</h3>
+            <p>То, что прячется в тумане, уже рядом</p>
+            <div class="pack__foot"><span class="pack__loader">Fabric</span><span class="pack__mods">15 модов</span></div>
+          </article>
+          <article class="pack reveal" data-delay="2" style="--pack:#d9a441">
+            <div class="pack__top"><span class="pack__cat">Технологии</span><span class="pack__ver">1.21.1</span></div>
+            <h3>Технокузница</h3>
+            <p>Create, Aeronautics и Mekanism: от шестерёнки до дирижабля</p>
+            <div class="pack__foot"><span class="pack__loader">NeoForge</span><span class="pack__mods">19 модов</span></div>
+          </article>
+          <article class="pack reveal" data-delay="3" style="--pack:#8f7fd6">
+            <div class="pack__top"><span class="pack__cat">Магия</span><span class="pack__ver">1.21.1</span></div>
+            <h3>Академия магии</h3>
+            <p>Заклинания, алтари и запретные знания</p>
+            <div class="pack__foot"><span class="pack__loader">NeoForge</span><span class="pack__mods">20 модов</span></div>
+          </article>
+          <article class="pack reveal" data-delay="0" style="--pack:#d98b5f">
+            <div class="pack__top"><span class="pack__cat">RPG</span><span class="pack__ver">1.21.1</span></div>
+            <h3>Клинок и судьба</h3>
+            <p>Настоящие бои, классы и добыча с характером</p>
+            <div class="pack__foot"><span class="pack__loader">NeoForge</span><span class="pack__mods">31 модов</span></div>
+          </article>
+          <article class="pack reveal" data-delay="1" style="--pack:#c9a35b">
+            <div class="pack__top"><span class="pack__cat">Квесты</span><span class="pack__ver">1.21.1</span></div>
+            <h3>Летопись героя</h3>
+            <p>Квесты, награды и смысл каждому дню</p>
+            <div class="pack__foot"><span class="pack__loader">Fabric</span><span class="pack__mods">16 модов</span></div>
+          </article>
+          <article class="pack reveal" data-delay="2" style="--pack:#4fae9f">
+            <div class="pack__top"><span class="pack__cat">Исследование</span><span class="pack__ver">26.4.1</span></div>
+            <h3>Дальние земли</h3>
+            <p>Мир без края: биомы, структуры и горизонты</p>
+            <div class="pack__foot"><span class="pack__loader">Fabric</span><span class="pack__mods">17 модов</span></div>
+          </article>
+          <article class="pack reveal" data-delay="3" style="--pack:#d96b6b">
+            <div class="pack__top"><span class="pack__cat">PvP</span><span class="pack__ver">1.21.11</span></div>
+            <h3>Арена PvP</h3>
+            <p>Чистые бои: точный удар, честный обзор</p>
+            <div class="pack__foot"><span class="pack__loader">Fabric</span><span class="pack__mods">19 модов</span></div>
+          </article>
+          <article class="pack reveal" data-delay="0" style="--pack:#c98f6b">
+            <div class="pack__top"><span class="pack__cat">Декор</span><span class="pack__ver">26.4.1</span></div>
+            <h3>Декор и уют</h3>
+            <p>Мебель, блоки и детали для дома мечты</p>
+            <div class="pack__foot"><span class="pack__loader">Quilt</span><span class="pack__mods">19 модов</span></div>
+          </article>
+          <article class="pack reveal" data-delay="1" style="--pack:#c75b6e">
+            <div class="pack__top"><span class="pack__cat">Хардкор</span><span class="pack__ver">1.21.11</span></div>
+            <h3>Один шанс</h3>
+            <p>Жизнь одна — и смерть имеет вес</p>
+            <div class="pack__foot"><span class="pack__loader">Fabric</span><span class="pack__mods">17 модов</span></div>
+          </article>
+          <article class="pack reveal" data-delay="2" style="--pack:#e0a458">
+            <div class="pack__top"><span class="pack__cat">Автоматизация</span><span class="pack__ver">1.21.1</span></div>
+            <h3>Завод под ключ</h3>
+            <p>Create, Aeronautics и Mekanism: завод, который летает</p>
+            <div class="pack__foot"><span class="pack__loader">NeoForge</span><span class="pack__mods">15 модов</span></div>
+          </article>
+          <article class="pack reveal" data-delay="3" style="--pack:#79b356">
+            <div class="pack__top"><span class="pack__cat">Ферма</span><span class="pack__ver">1.21.1</span></div>
+            <h3>Урожайная ферма</h3>
+            <p>Грядки, кухня и животные для уютной фермы</p>
+            <div class="pack__foot"><span class="pack__loader">Fabric</span><span class="pack__mods">14 модов</span></div>
+          </article>
+          <article class="pack reveal" data-delay="0" style="--pack:#e09f6b">
+            <div class="pack__top"><span class="pack__cat">Семья</span><span class="pack__ver">1.21.1</span></div>
+            <h3>Для всей семьи</h3>
+            <p>Добрые звери, общие приключения и никакой токсичности</p>
+            <div class="pack__foot"><span class="pack__loader">Fabric</span><span class="pack__mods">15 модов</span></div>
+          </article>
+          <article class="pack reveal" data-delay="1" style="--pack:#c9a38b">
+            <div class="pack__top"><span class="pack__cat">Уют</span><span class="pack__ver">26.4.1</span></div>
+            <h3>Тихий вечер</h3>
+            <p>Мягкий свет, звуки природы и дом, где хочется остаться</p>
+            <div class="pack__foot"><span class="pack__loader">Fabric</span><span class="pack__mods">16 модов</span></div>
+          </article>
+          <article class="pack reveal" data-delay="2" style="--pack:#c2a35a">
+            <div class="pack__top"><span class="pack__cat">Классика</span><span class="pack__ver">1.20.1</span></div>
+            <h3>Золотая классика</h3>
+            <p>Forge 1.20.1 — эпоха, в которую играют до сих пор</p>
+            <div class="pack__foot"><span class="pack__loader">Forge</span><span class="pack__mods">25 модов</span></div>
+          </article>
+          <article class="pack reveal" data-delay="3" style="--pack:#52b3c9">
+            <div class="pack__top"><span class="pack__cat">Ваниль+</span><span class="pack__ver">26.4.1</span></div>
+            <h3>Ванильный плюс</h3>
+            <p>Тот же Minecraft — просто удобнее и красивее</p>
+            <div class="pack__foot"><span class="pack__loader">Fabric</span><span class="pack__mods">22 модов</span></div>
+          </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec shots" id="screens">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="eyebrow">Скриншоты</div>
+        <h2>Так выглядит <span class="accent">Near Client</span>.</h2>
+        <p>Тёмная тема Dusk Ember, каталог сборок, менеджер модов и живая консоль. Нажми на скриншот, чтобы рассмотреть детали.</p>
+      </div>
+      <div class="shots__main reveal">
+        <button class="shot" type="button" data-full="assets/home.png" data-caption="Главный экран: подборка сборок и запуск" aria-label="Открыть скриншот: главный экран">
+          <img src="assets/home.png" width="1702" height="1020" alt="Главный экран Near Client" loading="lazy" decoding="async">
+          <span class="shot__cap"><span>Главный экран</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+        </button>
+      </div>
+      <div class="shots__grid">
+        <button class="shot reveal" type="button" data-full="assets/packs.png" data-caption="Каталог сборок: 20 готовых наборов" aria-label="Открыть скриншот: каталог сборок">
+          <img src="assets/packs.png" width="1702" height="1020" alt="Каталог сборок Near Client" loading="lazy" decoding="async">
+          <span class="shot__cap"><span>Каталог сборок</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+        </button>
+        <button class="shot reveal" type="button" data-delay="1" data-full="assets/mods.png" data-caption="Моды сборки: Modrinth" aria-label="Открыть скриншот: моды Modrinth">
+          <img src="assets/mods.png" width="1702" height="1020" alt="Менеджер модов: Modrinth" loading="lazy" decoding="async">
+          <span class="shot__cap"><span>Моды · Modrinth</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+        </button>
+        <button class="shot reveal" type="button" data-delay="2" data-full="assets/mods-curseforge.png" data-caption="Моды сборки: CurseForge" aria-label="Открыть скриншот: моды CurseForge">
+          <img src="assets/mods-curseforge.png" width="1702" height="1020" alt="Менеджер модов: CurseForge" loading="lazy" decoding="async">
+          <span class="shot__cap"><span>Моды · CurseForge</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+        </button>
+        <button class="shot reveal" type="button" data-full="assets/instances.png" data-caption="Мои сборки: установленные версии и запуск" aria-label="Открыть скриншот: мои сборки">
+          <img src="assets/instances.png" width="1702" height="1020" alt="Мои сборки в Near Client" loading="lazy" decoding="async">
+          <span class="shot__cap"><span>Мои сборки</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+        </button>
+        <button class="shot reveal" type="button" data-delay="1" data-full="assets/settings.png" data-caption="Настройки: память, Java и папки" aria-label="Открыть скриншот: настройки">
+          <img src="assets/settings.png" width="1702" height="1020" alt="Настройки Near Client" loading="lazy" decoding="async">
+          <span class="shot__cap"><span>Настройки</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+        </button>
+        <button class="shot reveal" type="button" data-delay="2" data-full="assets/console.png" data-caption="Консоль запуска: видно, что происходит" aria-label="Открыть скриншот: консоль запуска">
+          <img src="assets/console.png" width="1702" height="1020" alt="Консоль запуска Near Client" loading="lazy" decoding="async">
+          <span class="shot__cap"><span>Консоль запуска</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="download" id="download">
+    <div class="wrap">
+      <div class="download__grid">
+        <div class="download__copy reveal">
+          <div class="eyebrow">Скачать</div>
+          <h2>Один установщик — и <span class="accent">в игру</span>.</h2>
+          <p>Near Client устанавливается в профиль пользователя, без прав администратора. Minecraft, Java и моды докачаются при первом запуске выбранной сборки.</p>
+          <ol class="steps">
+            <li><b>Скачай установщик</b><span>NearClient-Setup-1.0.0.exe · 114,16 МБ · Windows 10/11 x64</span></li>
+            <li><b>Запусти и следуй шагам мастера</b><span>Установка в %LOCALAPPDATA%\Programs\Near Client, ярлыки — в «Пуске» и на рабочем столе.</span></li>
+            <li><b>Выбери сборку и нажми «Играть»</b><span>Первый запуск скачает нужную версию Minecraft, Java и моды. Дальше можно играть офлайн.</span></li>
+          </ol>
+          <div class="notice">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9v4m0 4h.01M10.3 3.9 2.6 17.2A2 2 0 0 0 4.3 20h15.4a2 2 0 0 0 1.7-2.8L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+            <p><b>SmartScreen может предупредить.</b> Установщик пока не подписан сертификатом: «Неизвестный издатель» → «Подробнее» → «Выполнить в любом случае». Это нормально для независимого проекта с открытым кодом.</p>
+          </div>
+        </div>
+        <aside class="dl-card reveal" data-delay="1">
+          <div class="dl-card__head">
+            <img src="assets/icon.png" width="72" height="72" alt="">
+            <div>
+              <h3>Near Client</h3>
+              <p>Windows 10/11 · x64<br>Установщик для одного пользователя</p>
+            </div>
+            <span class="dl-card__ver">v1.0.0</span>
+          </div>
+          <a class="btn btn--primary btn--block btn--lg" href="https://github.com/GGTOMA/Near-Client/releases/latest/download/NearClient-Setup-1.0.0.exe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg> Скачать установщик <span class="btn__meta">114,16 МБ</span></a>
+          <p class="dl-card__sub"><a href="https://github.com/GGTOMA/Near-Client/releases" target="_blank" rel="noopener">Все релизы на GitHub</a> · <a href="https://github.com/GGTOMA/Near-Client" target="_blank" rel="noopener">исходный код</a></p>
+          <ul class="dl-card__facts">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Без прав администратора и без установки драйверов</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Офлайн-аккаунты и запуск без интернета после установки</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Ярлыки в «Пуске» и на рабочем столе, удаление через «Параметры Windows»</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Лицензия MIT — код открыт для проверки и доработки</span></li>
+          </ul>
+          <details>
+            <summary>Контрольная сумма SHA-256</summary>
+            <code>c74ae0e7674fa6f32894d4d3c51016da25307a548de4dbb0a6d21e155d280096</code>
+          </details>
+        </aside>
+      </div>
+      <div class="reqs reveal">
+        <div class="req"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg><div><b>Windows 10/11 x64</b><span>64-битная система</span></div></div>
+        <div class="req"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/></svg><div><b>8 ГБ ОЗУ</b><span>16 ГБ — для тяжёлых сборок</span></div></div>
+        <div class="req"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg><div><b>~2 ГБ на диске</b><span>плюс место под моды и миры</span></div></div>
+        <div class="req"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg><div><b>Интернет</b><span>для установки и первой загрузки</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec faq-sec" id="faq">
+    <div class="wrap">
+      <div class="sec-head reveal" style="margin-left:auto;margin-right:auto;text-align:center">
+        <div class="eyebrow" style="justify-content:center">FAQ</div>
+        <h2>Частые <span class="accent">вопросы</span>.</h2>
+      </div>
+      <div class="faq reveal">
+        <details open>
+          <summary>Near Client — официальный лаунчер Minecraft?<span class="faq__plus" aria-hidden="true"></span></summary>
+          <div class="faq__a">Нет. Это независимый неофициальный лаунчер, не связанный с Mojang Studios или Microsoft. Для игры на официальных серверах нужна приобретённая копия Minecraft; Near Client поддерживает локальные офлайн-профили.</div>
+        </details>
+        <details>
+          <summary>Нужен ли аккаунт Microsoft?<span class="faq__plus" aria-hidden="true"></span></summary>
+          <div class="faq__a">Нет. В версии 1.0.0 доступны <b>офлайн-аккаунты</b>: ник, скин и локальный профиль. Входа в Microsoft и онлайн-режима пока нет.</div>
+        </details>
+        <details>
+          <summary>Нужно ли отдельно устанавливать Java?<span class="faq__plus" aria-hidden="true"></span></summary>
+          <div class="faq__a">Нет. Лаунчер сам скачивает подходящую версию Java (Temurin) под выбранную версию Minecraft и использует её при запуске.</div>
+        </details>
+        <details>
+          <summary>Почему Windows предупреждает о неизвестном издателе?<span class="faq__plus" aria-hidden="true"></span></summary>
+          <div class="faq__a">Установщик не подписан сертификатом подписи кода — это платная услуга для разработчиков. SmartScreen показывает «Неизвестный издатель» для новых независимых программ. Нажми <b>«Подробнее» → «Выполнить в любом случае»</b>.</div>
+        </details>
+        <details>
+          <summary>Будут ли автообновления?<span class="faq__plus" aria-hidden="true"></span></summary>
+          <div class="faq__a">Автообновления в 1.0.0 пока нет. Новые версии публикуются в <a href="https://github.com/GGTOMA/Near-Client/releases" target="_blank" rel="noopener">GitHub Releases</a>: следи за релизами или установи новый установщик поверх старого — настройки и миры сохранятся.</div>
+        </details>
+        <details>
+          <summary>Где хранятся сборки, миры и настройки?<span class="faq__plus" aria-hidden="true"></span></summary>
+          <div class="faq__a">Сама программа — в <b>%LOCALAPPDATA%\Programs\Near Client</b>, сборки, моды и настройки — в <b>%APPDATA%\NearClient</b>. При удалении лаунчера папка с данными не удаляется.</div>
+        </details>
+        <details>
+          <summary>Можно ли импортировать свой .mrpack или сборку с CurseForge?<span class="faq__plus" aria-hidden="true"></span></summary>
+          <div class="faq__a">В 1.0.0 импорта .mrpack нет — доступны 20 встроенных сборок. Каталог CurseForge требует API-ключ, поэтому для трёх сборок с CurseForge-модами используются проверенные прямые ссылки. Импорт — в планах.</div>
+        </details>
+        <details>
+          <summary>Работает ли лаунчер на Linux или macOS?<span class="faq__plus" aria-hidden="true"></span></summary>
+          <div class="faq__a">Пока только Windows 10/11 x64. Исходный код открыт под лицензией MIT — сообщество может помочь с другими платформами.</div>
+        </details>
+        <details>
+          <summary>Где сообщить об ошибке или предложить идею?<span class="faq__plus" aria-hidden="true"></span></summary>
+          <div class="faq__a">Создай issue в <a href="https://github.com/GGTOMA/Near-Client/issues" target="_blank" rel="noopener">GitHub Issues</a> и приложи описание, шаги для повтора и фрагмент лога из консоли лаунчера.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="#top" aria-label="Near Client — наверх">
+          <img src="assets/icon.png" width="36" height="36" alt="">
+          <span>Near <em>Client</em></span>
+        </a>
+        <p>Лёгкий лаунчер Minecraft с готовыми сборками, офлайн-аккаунтами и автоматической установкой модов. Открытый исходный код, лицензия MIT.</p>
+      </div>
+      <div>
+        <h4>Продукт</h4>
+        <ul>
+          <li><a href="#features">Возможности</a></li>
+          <li><a href="#tech">Технологии</a></li>
+          <li><a href="#packs">Сборки</a></li>
+          <li><a href="#screens">Скриншоты</a></li>
+          <li><a href="#download">Скачать</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Проект</h4>
+        <ul>
+          <li><a href="https://github.com/GGTOMA/Near-Client" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://github.com/GGTOMA/Near-Client/releases" target="_blank" rel="noopener">Релизы</a></li>
+          <li><a href="https://github.com/GGTOMA/Near-Client/issues" target="_blank" rel="noopener">Issues</a></li>
+          <li><a href="https://github.com/GGTOMA/Near-Client/blob/main/LICENSE" target="_blank" rel="noopener">Лицензия MIT</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Помощь</h4>
+        <ul>
+          <li><a href="#faq">Частые вопросы</a></li>
+          <li><a href="#download">Установка</a></li>
+          <li><a href="https://github.com/GGTOMA/Near-Client#readme" target="_blank" rel="noopener">README</a></li>
+          <li><a href="https://github.com/GGTOMA/Near-Client/issues/new" target="_blank" rel="noopener">Сообщить об ошибке</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2027 Near Client · MIT License</span>
+      <span>Неофициальный проект, не связан с Mojang Studios или Microsoft.</span>
+    </div>
+  </div>
+</footer>
+
+<dialog class="lightbox" id="lightbox" aria-label="Просмотр скриншота">
+  <div class="lightbox__bar">
+    <span class="lightbox__title" id="lightbox-title">Скриншот</span>
+    <button class="lightbox__close" type="button" aria-label="Закрыть"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="lightbox__stage">
+    <button class="lightbox__nav" type="button" data-dir="prev" aria-label="Предыдущий скриншот"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+    <img class="lightbox__img" id="lightbox-img" alt="">
+    <button class="lightbox__nav" type="button" data-dir="next" aria-label="Следующий скриншот"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+  </div>
+</dialog>
+
+<script src="site.js" defer></script>
+</body>
+</html>
